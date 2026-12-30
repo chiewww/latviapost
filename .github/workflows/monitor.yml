@@ -1,4 +1,4 @@
-name: Monitor Latvijas Pasts site
+name: Monitor Latvijas Pasts 
 
 on:
   # Run once every day.
